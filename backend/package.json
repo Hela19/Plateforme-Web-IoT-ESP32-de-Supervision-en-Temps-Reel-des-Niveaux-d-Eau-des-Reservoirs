@@ -1,0 +1,22 @@
+{
+  "name": "supervision-eau-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serveur et tableau de bord de supervision des niveaux d'eau (ESP32, Node.js, Firebase)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node -r ./test/preparer.js test/api.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "firebase-admin": "^14.7.0",
+    "helmet": "^9.0.0",
+    "morgan": "^1.12.1"
+  }
+}
