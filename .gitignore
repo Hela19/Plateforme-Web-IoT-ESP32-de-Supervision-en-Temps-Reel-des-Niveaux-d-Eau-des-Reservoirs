@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+secrets.h
+**/config/*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+node_modules/
+build/
+*.bin
+*.elf
+*.log
